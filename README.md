@@ -1,3 +1,5 @@
+
+
 # Hiccup
 
 A super strict yet probably too lenient methodology for writing maintainable CSS.
@@ -278,4 +280,4 @@ In short YES. But we won't, why? CSS is global meaning that the level of specifi
 
 ### Conclusion
 
-Hiccup is still in it's very early days and there is still plenty of room to improve so any suggetions / edits please fire through a PR.
+Hiccup is still in it's very early days and there is still plenty of room to improve so any suggestions / edits please fire through a PR.
